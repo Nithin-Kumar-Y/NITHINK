@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nithin Kumar Y — Founder of NITHINK</title>
+    <meta
+      name="description"
+      content="Portfolio of Nithin Kumar Y, Computer Science student at JSS STU Mysuru building AI-powered full-stack applications and running NITHINK."
+    />
+    <meta name="author" content="Nithin Kumar Y" />
+    <meta name="theme-color" content="#090B0E" />
+
+    <!-- Favicon (NITHINK Logo) -->
+    <link rel="icon" type="image/png" href="/assets/aistudio/NITHINK_LOGO_prototype_de587028.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/NITHINK_LOGO_prototype_de587028.png" />
+
+    <!-- Open Graph / Social Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NITHINK" />
+    <meta property="og:title" content="Nithin Kumar Y — Founder of NITHINK" />
+    <meta
+      property="og:description"
+      content="Computer Science student building AI-powered full-stack applications, and running NITHINK, a one-person software and growth company."
+    />
+    <meta property="og:image" content="/assets/aistudio/NITHINK_LOGO_prototype_de587028.png" />
+    <meta property="og:image:alt" content="NITHINK logo" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nithin Kumar Y — Founder of NITHINK" />
+    <meta
+      name="twitter:description"
+      content="Computer Science student building AI-powered full-stack applications, and running NITHINK, a one-person software and growth company."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/NITHINK_LOGO_prototype_de587028.png" />
+
+    <!-- Fonts: Bricolage Grotesque (Display), Plus Jakarta Sans (Body), JetBrains Mono (Data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent light flash before hydration; dark theme is the default -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('nithink-theme');
+          if (stored === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nithin Kumar Y",
+        "jobTitle": "Founder & Owner",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "NITHINK",
+          "description": "NITHINK is a software service and personal growth foundation."
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "JSS Science and Technology University, Mysuru"
+        },
+        "email": "mailto:nithinkumar.y.2050@gmail.com",
+        "sameAs": [
+          "https://github.com/Nithin-Kumar-Y",
+          "https://www.linkedin.com/in/nithin-kumar-y-0b54b1375",
+          "https://leetcode.com/u/pheonix_nithin/",
+          "https://www.hackerrank.com/profile/nithinkumar_y_21"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] text-[#0F1419] dark:bg-[#090B0E] dark:text-[#F4F5F7] antialiased selection:bg-orange-500/25 selection:text-orange-600 dark:selection:text-orange-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
